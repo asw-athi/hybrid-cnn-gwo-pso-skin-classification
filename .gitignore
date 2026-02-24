@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/
+models/
+*.pth
+*.h5
+.env
+*.pkl
+*.csv
+__pycache__/
+*.pyc
+*.pkl
+*.h5
+*.csv
+data/
+MicronutrientDeficiencyData-1.zip
